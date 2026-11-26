@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gym Registration</title>
+  </head>
+  <body>
+    <header>
+      <h1>Start Training Today</h1>
+      <h2>-----CREATE YOUR ACCOUNT THIS WEBSITE-----</h2>
+    </header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#form">form</a>
+    </nav>
+    <hr />
+    <main>
+      <section id="home">
+        <h2>welcome to our Gym</h2>
+        <p>you can start your gym journey with us today!</p>
+        <h3>why choose us?</h3>
+        <p>can work out at home.</p>
+        <p>we have a lot of facilities for you to use.</p>
+        <p>can also use our online training program to train at home.</p>
+        <p>
+          <strong>
+            we have a lot of professional trainers to help you with your
+            training.
+          </strong>
+        </p>
+        <figure>
+          <img
+            src="https://png.pngtree.com/background/20230516/original/pngtree-large-room-full-of-equipment-in-a-gym-picture-image_2611111.jpg"
+            alt="gym equipment image"
+          />
+          <figcaption>gym image</figcaption>
+        </figure>
+      </section>
+      <hr />
+      <section id="about">
+        <h2>About Us</h2>
+        <h3>learn more about our gym and what we offer!</h3>
+        <p>
+          we are a team of passionate fitness enthusiasts who are dedicated to
+          helping you achieve your health and wellness goals.<br />
+          our mission is to provide a supportive and motivating environment for
+          all our members.
+        </p>
+        <p>you can find fitness programs for all levels of experience.</p>
+        <ul>
+          <li><em>beginner</em> programs</li>
+          <li><em>intermediate</em> programs</li>
+          <li><em>advanced</em> programs</li>
+        </ul>
+        <figure>
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/071/852/717/small_2x/a-gym-with-many-tread-machines-and-exercise-equipment-photo.jpeg"
+            alt="work out machines"
+          />
+          <figcaption>gym image</figcaption>
+        </figure>
+      </section>
+      <hr />
+      <section id="form">
+        <h2>Registration Form</h2>
+        <h3>please fill out the form below to register for our gym:</h3>
+        <p>you can register for any of our programs :</p>
+        <form>
+          <fieldset>
+            <legend>check your programs:</legend>
+            <label>
+              <input type="checkbox" name="programs" value="yoga" />
+              yoga
+            </label>
+            <label>
+              <input type="checkbox" name="programs" value="swimming" />
+              swimming
+            </label>
+            <label>
+              <input type="checkbox" name="programs" value="fitness" />
+              fitness
+            </label>
+          </fieldset>
+          <hr />
+          <label for="fullname">Full name</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your name"
+            required
+            autocomplete="name"
+          />
+          <label for="lastname">Last name</label>
+          <input
+            type="text"
+            id="lastname"
+            name="lastname"
+            placeholder="Enter your last name"
+            required
+            autocomplete="family-name"
+          /><br />
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your E-mail address"
+            required
+            autocomplete="email"
+          />
+          <label for="phonenumber">Phone number</label>
+          <input
+            type="tel"
+            id="phonenumber"
+            name="phonenumber"
+            placeholder="Enter your phone number"
+            autocomplete="tel"
+          /><br />
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Create a password"
+            minlength="8"
+            required
+          /><br />
+          <fieldset>
+            <legend>Gender:</legend>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male" /><br />
+            <label for="female">Female</label>
+            <input
+              type="radio"
+              id="female"
+              name="gender"
+              value="female"
+            /><br />
+            <label for="other">Other</label>
+            <input type="radio" id="other" name="gender" value="other" />
+            <br />
+          </fieldset>
+          <button type="submit">Register</button>
+        </form>
+      </section>
+    </main>
+    <hr />
+    <footer>
+      <p>&copy; 2026 Your Gym. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
