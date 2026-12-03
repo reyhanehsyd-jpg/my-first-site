@@ -13,6 +13,7 @@
     <nav>
       <a href="#home">HOME</a>
       <a href="#menu">MENU</a>
+      <a href="#order">ORDER</a>
       <a href="#about">ABOUT</a>
       <a href="#contact">CONTACT</a>
     </nav>
@@ -80,6 +81,120 @@
           <li>Bagel</li>
         </ul>
       </section>
+      <details>
+        <summary>Special Drinks:</summary>
+        <p>Choose your favorite special drink and add it to your order!</p>
+        <ul>
+          <li>caramel macchiato</li>
+          <li>vanilla latte</li>
+          <li>mocha</li>
+        </ul>
+      </details>
+      <hr />
+      <section id="order">
+        <h2>Place Your Order</h2>
+        <p>
+          Ready to enjoy your favorite drink? Choose your favorite coffee,
+          customize it just the way you like, and place your order.<br />
+          We'll prepare it fresh and make sure your Cozy Cup experience is
+          special!
+        </p>
+        <form>
+          <fieldset>
+            <legend>your order</legend>
+            <!--choose your drink-->
+            <label for="order">choose your drink:</label>
+            <select id="order" name="order" required>
+              <option value="" disabled selected>choose a drink</option>
+              <option value="espresso">Espresso</option>
+              <option value="americano">Americano</option>
+              <option value="cappuccino">Cappuccino</option>
+              <option value="latte">Latte</option>
+              <option value="hot-chocolate">Hot Chocolate</option>
+              <option value="turkish-coffee">Turkish Coffee</option>
+            </select>
+            <br />
+            <!--choose your size-->
+            <fieldset>
+              <legend>choose your size:</legend>
+              <input type="radio" id="small" name="size" value="small" required />
+              <label for="small">Small</label>
+              <input type="radio" id="medium" name="size" value="medium" />
+              <label for="medium">Medium</label>
+              <input type="radio" id="large" name="size" value="large" />
+            <label for="large">Large</label>
+          </fieldset>
+          <br />
+          <!--choose extra options-->
+          <fieldset>
+            <legend>extra options:</legend>
+            <label for="extra-shot">Extra shot</label>
+            <input
+              type="checkbox"
+              id="extra-shot"
+              name="extras"
+              value="extra-shot"
+            />
+            <label for="soy-milk">Soy Milk</label>
+            <input
+              type="checkbox"
+              id="soy-milk"
+              name="extras"
+              value="soy-milk"
+            />
+            <label for="whipped-cream">whipped cream</label>
+            <input
+              type="checkbox"
+              id="whipped-cream"
+              name="extras"
+              value="whipped-cream"
+            />
+            <label for="caramel-syrup">caramel syrup</label>
+            <input
+              type="checkbox"
+              id="caramel-syrup"
+              name="extras"
+              value="caramel-syrup"
+            />
+            <label for="vanilla-syrup">vanilla syrup</label>
+            <input
+              type="checkbox"
+              id="vanilla-syrup"
+              name="extras"
+              value="vanilla-syrup"
+            />
+          </fieldset>
+          <br />
+          <!--choose order type-->
+          <fieldset>
+            <legend>order type:</legend>
+            <label for="takeaway">takeaway</label>
+            <input
+              type="radio"
+              id="takeaway"
+              name="order-type"
+              value="takeaway"
+              required
+            />
+            <label for="dine-in">dine-in</label>
+            <input
+              type="radio"
+              id="dine-in"
+              name="order-type"
+              value="dine-in"
+            />
+            <label for="delivery">delivery</label>
+            <input
+              type="radio"
+              id="delivery"
+              name="order-type"
+              value="delivery"
+            />
+          </fieldset>
+          <br />
+          <button type="submit">place order</button>
+        </form>
+      </section>
       <hr />
       <section id="about">
         <h2>About Cozy Cup</h2>
@@ -141,6 +256,6 @@
         </form>
       </section>
     </main>
-    <footer>&copy;2026 cozy cup.all rights reserved</footer>
+    <footer> &copy; 2026 Cozy Cup. All rights reserved.</footer>
   </body>
 </html>
